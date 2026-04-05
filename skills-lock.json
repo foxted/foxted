@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "anti-hype-prose": {
+      "source": "foxted/skills",
+      "sourceType": "github",
+      "computedHash": "a5cbf18f01dfc0ddd2e67d1b18f5d2238be8587e6266aa68825661a489e8a935"
+    },
+    "conventional-commits": {
+      "source": "foxted/skills",
+      "sourceType": "github",
+      "computedHash": "0840efcfe01af83e43c8dc9fcc4b3dcb00095a8fe812d5fd5faa8bb0eed3b2e0"
+    },
+    "writing-clearly-and-concisely": {
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github",
+      "computedHash": "136a0413255aa82d800459c775eabf041620b2e9cbf2d713b739bf1b87a3db3a"
+    }
+  }
+}

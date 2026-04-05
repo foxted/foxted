@@ -12,9 +12,18 @@ Multi-developer webhook testing using Go, Next.js, Redis Streams, and gRPC. Solv
 **[Personal Site](https://valentinprugnaud.dev)** - Blog and portfolio  
 Writing about developer experience, platform engineering, and building tools.
 
+**[Sonde](https://sonde.sh)** - AI-native CLI manifest and tooling  
+Manifest-driven validation, scoring, and reports so agents and CI share one contract for CLI behavior.
+
+**[Amplotting](https://amplotting.com)** - AI novel plot planner  
+Conversational planning that turns story ideas into structured beats and scene seeds.
+
+**Aftermath** - AI incident analysis platform for Vercel. (coming soon)
+
 ## 💼 What I Do
 
 I spent the last 6 years at TELUS building developer experience infrastructure:
+
 - Led CI/CD platform serving 250+ applications across 50+ engineering teams
 - Migrated organization from Jenkins to GitHub Actions (96% deployment time reduction)
 - Built internal deployment platform replicating Vercel's UX on Google Cloud Run
@@ -41,7 +50,7 @@ Before that: startups, agencies, and founding Speakbox (mental health platform, 
 ## 📫 Let's Connect
 
 - [LinkedIn](https://linkedin.com/in/valentinprugnaud)
-- [Twitter](https://twitter.com/valentinprgnd)
+- [X](https://x.com/valentinprgnd)
 - [Blog](https://valentinprugnaud.dev)
 
 ## ⚡ Beyond Code
