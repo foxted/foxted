@@ -20,6 +20,14 @@ Conversational planning that turns story ideas into structured beats and scene s
 
 **Aftermath** - AI incident analysis platform for Vercel. (coming soon)
 
+## 🗄️ Archived (reference only)
+
+These projects are **not live** and **not maintained**. They stay on GitHub as archived code samples—useful for ideas and implementation detail, not as products to run or depend on.
+
+**[Variate](https://github.com/VariateHQ/variate-engine)** — A/B and multivariate testing for Vue.js and React; explored approaches beyond mutating the DOM at runtime.
+
+**[Supagrate](https://github.com/supagrate/cli)** — Hasura-style migrations for Supabase (Go CLI), from before standardizing on Supabase’s migration workflow.
+
 ## 💼 What I Do
 
 I spent the last 6 years at TELUS building developer experience infrastructure:
@@ -33,11 +41,19 @@ Before that: startups, agencies, and founding Speakbox (mental health platform, 
 
 ## 🛠️ Tech I Work With
 
-**Core:** TypeScript/JavaScript, Go, Node.js  
-**Frontend:** Next.js, React, Vue.js/Nuxt.js  
-**Backend:** Nest.js, PostgreSQL, GraphQL, REST APIs  
-**Infrastructure:** GCP, GitHub Actions, Kubernetes, Pulumi, Terraform  
-**Currently exploring:** Golang, Redis Streams, gRPC
+**Core:** TypeScript/JavaScript, Go, Node.js
+
+**Frontend:** Next.js, React, Vue.js/Nuxt.js
+
+**Backend:** PostgreSQL, GraphQL, REST APIs
+
+**Services & messaging:** Redis, gRPC
+
+**Integrations:** Clerk, Supabase, Resend & More
+
+**Infrastructure:** Vercel, GCP, GitHub Actions, Kubernetes, Pulumi, Terraform
+
+**AI-assisted development:** Cursor, Codex, Claude Code
 
 ## 🎯 Interested In
 
