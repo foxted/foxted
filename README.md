@@ -18,7 +18,7 @@ Manifest-driven validation, scoring, and reports so agents and CI share one cont
 **[Amplotting](https://amplotting.com)** - AI novel plot planner  
 Conversational planning that turns story ideas into structured beats and scene seeds.
 
-**Aftermath** - AI incident analysis platform for Vercel. (coming soon)
+**[Aftermath](https://aftermath.sh)** - AI incident analysis platform for Vercel. (coming soon)
 
 ## 🗄️ Archived (reference only)
 
