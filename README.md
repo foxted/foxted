@@ -6,6 +6,8 @@ I build tools and infrastructure that help developers ship faster. Currently exp
 
 ## 🚀 Currently Building
 
+**[Aftermath](https://aftermath.sh)** - AI production memory layer for engineering teams. (coming soon)
+
 **[Hookie](https://hookie.sh)** - Open-source webhook development tool  
 Multi-developer webhook testing using Go, Next.js, Redis Streams, and gRPC. Solving the problem of local webhook testing for distributed teams.
 
@@ -17,8 +19,6 @@ Manifest-driven validation, scoring, and reports so agents and CI share one cont
 
 **[Amplotting](https://amplotting.com)** - AI novel plot planner  
 Conversational planning that turns story ideas into structured beats and scene seeds.
-
-**[Aftermath](https://aftermath.sh)** - AI incident analysis platform for Vercel. (coming soon)
 
 ## 🗄️ Archived (reference only)
 
