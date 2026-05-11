@@ -14,9 +14,6 @@ Multi-developer webhook testing using Go, Next.js, Redis Streams, and gRPC. Solv
 **[Personal Site](https://valentinprugnaud.dev)** - Blog and portfolio  
 Writing about developer experience, platform engineering, and building tools.
 
-**[Sonde](https://sonde.sh)** - AI-native CLI manifest and tooling  
-Manifest-driven validation, scoring, and reports so agents and CI share one contract for CLI behavior.
-
 **[Amplotting](https://amplotting.com)** - AI novel plot planner  
 Conversational planning that turns story ideas into structured beats and scene seeds.
 
