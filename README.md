@@ -1,73 +1,44 @@
 # Hi, I'm Valentin 👋
 
-**Senior Software Engineer** specializing in Developer Experience, CI/CD, and platform engineering.
+**Product Engineer** who builds developer tools and the products around them, end to end.
 
-I build tools and infrastructure that help developers ship faster. Currently exploring how to make webhook testing less painful.
+I care about developer experience: reducing friction, shipping reliable tooling, and making complex workflows feel obvious. Based in Vancouver, BC.
 
-## 🚀 Currently Building
+## What I'm Building
 
-**[Aftermath](https://aftermath.sh)** - AI production memory layer for engineering teams. (coming soon)
+**[Hookie](https://hookie.sh)** - Open-source webhook development tool
+Receive, inspect, and relay webhook events locally without ngrok or public tunnels. Go, Next.js, Redis Streams, gRPC. 33 releases.
 
-**[Hookie](https://hookie.sh)** - Open-source webhook development tool  
-Multi-developer webhook testing using Go, Next.js, Redis Streams, and gRPC. Solving the problem of local webhook testing for distributed teams.
+**[RSC Boundary](https://rsc-boundary.valentinprugnaud.dev)** - Open-source devtool for Next.js and TanStack Start
+Visualize React Server vs Client Component boundaries in the App Router. Zero production cost, installable agent skill for Cursor and Claude Code.
 
-**[Personal Site](https://valentinprugnaud.dev)** - Blog and portfolio  
-Writing about developer experience, platform engineering, and building tools.
+**[Rachis](https://rachis.app)** - AI clinical note transcriber for physiotherapists
+Session recording to structured notes with insurance compliance built in.
 
-**[Amplotting](https://amplotting.com)** - AI novel plot planner  
-Conversational planning that turns story ideas into structured beats and scene seeds.
+**[ShiftCue](https://shiftcue.app)** - Volunteer shift and certification manager
+Built for community theatres, festivals, and events.
 
-## 🗄️ Archived (reference only)
+## Background
 
-These projects are **not live** and **not maintained**. They stay on GitHub as archived code samples—useful for ideas and implementation detail, not as products to run or depend on.
+14+ years building production web applications and developer-facing tooling. Most recently at TELUS, where I spent 4 years on developer experience: built an internal deployment platform modeled after Vercel's UX on Cloud Run, migrated 50+ teams from Jenkins to GitHub Actions (96% deployment time reduction), and founded an AI-powered incident workflow initiative that produced 500+ post-incident reports in 2 months.
 
-**[Variate](https://github.com/VariateHQ/variate-engine)** — A/B and multivariate testing for Vue.js and React; explored approaches beyond mutating the DOM at runtime.
+Before that: co-founded Speakbox (Techstars W21), a mental health SaaS platform, as CTO.
 
-**[Supagrate](https://github.com/supagrate/cli)** — Hasura-style migrations for Supabase (Go CLI), from before standardizing on Supabase’s migration workflow.
+## Tech
 
-## 💼 What I Do
+**Core:** TypeScript, Go, Node.js
+**Frontend:** Next.js, React
+**Backend:** PostgreSQL, GraphQL, REST APIs, gRPC
+**Services:** Redis, Supabase, pgvector
+**Infrastructure:** Vercel, GCP, GitHub Actions, Kubernetes, Pulumi
+**AI tooling:** Cursor, Claude Code, MCP, RAG, Embeddings
 
-I spent the last 6 years at TELUS building developer experience infrastructure:
+## Connect
 
-- Led CI/CD platform serving 250+ applications across 50+ engineering teams
-- Migrated organization from Jenkins to GitHub Actions (96% deployment time reduction)
-- Built internal deployment platform replicating Vercel's UX on Google Cloud Run
-- Established testing infrastructure, config management, and platform standards
-
-Before that: startups, agencies, and founding Speakbox (mental health platform, 2019-2024).
-
-## 🛠️ Tech I Work With
-
-**Core:** TypeScript/JavaScript, Go, Node.js
-
-**Frontend:** Next.js, React, Vue.js/Nuxt.js
-
-**Backend:** PostgreSQL, GraphQL, REST APIs
-
-**Services & messaging:** Redis, gRPC
-
-**Integrations:** Clerk, Supabase, Resend & More
-
-**Infrastructure:** Vercel, GCP, GitHub Actions, Kubernetes, Pulumi, Terraform
-
-**AI-assisted development:** Cursor, Codex, Claude Code
-
-## 🎯 Interested In
-
-- Developer Experience Engineering
-- Platform & Infrastructure Engineering
-- CI/CD Systems
-- Developer Tools & SDKs
-- Open Source Collaboration
-
-## 📫 Let's Connect
-
+- [Personal site + blog](https://valentinprugnaud.dev)
 - [LinkedIn](https://linkedin.com/in/valentinprugnaud)
 - [X](https://x.com/valentinprgnd)
-- [Blog](https://valentinprugnaud.dev)
 
-## ⚡ Beyond Code
+---
 
-- Known as Raposa de Fogo (Firefox 🔥🦊) in the capoeira community
-- Released two albums: [Miles Don't Matter](https://music.apple.com/us/album/miles-dont-matter/1692916821) and [Just A Matter Of Time](https://music.apple.com/us/album/just-a-matter-of-time/1627098910)
-- 🇫🇷 → 🇨🇦
+*Capoeirista (Raposa de Fogo), musician, and occasional human. 🇫🇷 → 🇨🇦*
