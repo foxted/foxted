@@ -4,6 +4,15 @@
 
 I care about developer experience: reducing friction, shipping reliable tooling, and making complex workflows feel obvious. Based in Vancouver, BC.
 
+<div align="center">
+  <a href="https://commit-history.com/foxted">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/foxted?theme=dark" />
+      <img alt="foxted's commit history" src="https://commit-history.com/embed/foxted" />
+    </picture>
+  </a>
+</div>
+
 ## What I'm Building
 
 **[Hookie](https://hookie.sh)** - Open-source webhook development tool
