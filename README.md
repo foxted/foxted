@@ -27,8 +27,6 @@ Log each hole as you play, then connect Cursor or Claude through MCP to analyze 
 **[RSC Boundary](https://rsc-boundary.valentinprugnaud.dev)** - Open-source devtool for Next.js and TanStack Start
 Visualize React Server vs Client Component boundaries in the App Router. Zero production cost, installable agent skill for Cursor and Claude Code.
 
-**[Sonde](https://github.com/sonde-sh/sonde)** - Manifest contract and scoring tool for AI-native CLI workflows
-
 ## Background
 
 14+ years building production web applications and developer-facing tooling. 7 years at TELUS: 3 years on the API team, then 4 years on developer experience, where I built an internal deployment platform modeled after Vercel's UX on Cloud Run, migrated 50+ teams from Jenkins to GitHub Actions (96% deployment time reduction), and built an AI-powered incident workflow in 5 weeks that processed 500+ post-incident reports within a couple weeks of high-traffic periods.
