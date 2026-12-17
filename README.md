@@ -15,8 +15,14 @@ I care about developer experience: reducing friction, shipping reliable tooling,
 
 ## What I'm Building
 
-**[Hookie](https://hookie.sh)** - Open-source webhook development tool
-Receive, inspect, and relay webhook events locally without ngrok or public tunnels. Go, Next.js, Redis Streams, gRPC. 3 releases.
+**[Streambench](https://streambench.app)** - Native Mac client for Kafka, Redpanda, and NATS JetStream
+Like TablePlus, but for streams. Built for Apple Silicon, local-first, with credentials stored in the Keychain. $89 one-time.
+
+**[Carnet](https://carnet.dev)** - MCP-native job-search tracker
+Point an MCP client at it and your agent searches, logs, and researches applications.
+
+**[Roundr](https://roundrgolf.app)** - Golf score tracker for beginners
+Log each hole as you play, then connect Cursor or Claude through MCP to analyze your rounds.
 
 **[RSC Boundary](https://rsc-boundary.valentinprugnaud.dev)** - Open-source devtool for Next.js and TanStack Start
 Visualize React Server vs Client Component boundaries in the App Router. Zero production cost, installable agent skill for Cursor and Claude Code.
