@@ -1,6 +1,6 @@
 # Hi, I'm Valentin 👋
 
-**Product Engineer** who builds developer tools and the products around them, end to end.
+Senior Engineer on the Developer Acceleration team at Jane.
 
 I care about developer experience: reducing friction, shipping reliable tooling, and making complex workflows feel obvious. Based in Vancouver, BC.
 
@@ -14,6 +14,8 @@ I care about developer experience: reducing friction, shipping reliable tooling,
 </div>
 
 ## What I'm Building
+
+Streambench, Carnet, and Roundr are things I build on the side.
 
 **[Streambench](https://streambench.app)** - Native Mac client for Kafka, Redpanda, and NATS JetStream
 Like TablePlus, but for streams. Built for Apple Silicon, local-first, with credentials stored in the Keychain. $89 one-time.
