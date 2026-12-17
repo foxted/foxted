@@ -1,6 +1,6 @@
 # Hi, I'm Valentin 👋
 
-**Product Engineer** who builds developer tools and the products around them, end to end.
+Senior Engineer on the Developer Acceleration team at Jane.
 
 I care about developer experience: reducing friction, shipping reliable tooling, and making complex workflows feel obvious. Based in Vancouver, BC.
 
@@ -15,6 +15,8 @@ I care about developer experience: reducing friction, shipping reliable tooling,
 
 ## What I'm Building
 
+Streambench, Carnet, and Roundr are things I build on the side.
+
 **[Streambench](https://streambench.app)** - Native Mac client for Kafka, Redpanda, and NATS JetStream
 Like TablePlus, but for streams. Built for Apple Silicon, local-first, with credentials stored in the Keychain. $89 one-time.
 
@@ -26,8 +28,6 @@ Log each hole as you play, then connect Cursor or Claude through MCP to analyze 
 
 **[RSC Boundary](https://rsc-boundary.valentinprugnaud.dev)** - Open-source devtool for Next.js and TanStack Start
 Visualize React Server vs Client Component boundaries in the App Router. Zero production cost, installable agent skill for Cursor and Claude Code.
-
-**[Sonde](https://github.com/sonde-sh/sonde)** - Manifest contract and scoring tool for AI-native CLI workflows
 
 ## Background
 
